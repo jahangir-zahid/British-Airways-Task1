@@ -9,8 +9,6 @@
   <img src="https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge" />
 </p>
 
----
-
 ## 🛫 Project Overview
 
 **How many passengers on each flight are likely to be eligible for airport lounge access?**
