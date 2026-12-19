@@ -1,4 +1,4 @@
-# ✈️ British Airways — Lounge Eligibility Lookup Model
+# British Airways — Lounge Eligibility Lookup Model
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=4DA6FF&center=true&vCenter=true&width=700&lines=British+Airways+Data+Science+Project;Lounge+Demand+Forecasting;Turning+Flight+Data+Into+Insights" alt="Animated project introduction" />
