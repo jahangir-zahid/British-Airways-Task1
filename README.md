@@ -221,8 +221,6 @@ The lookup model can support future flight schedules through a straightforward p
 | Percentage Calculations | Estimating lounge eligibility rates |
 | Python (Pandas) | Possible reproduction and automation of group calculations |
 
----
-
 ## 📁 Project Files
 
 | File | Description |
