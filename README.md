@@ -161,8 +161,6 @@ Expected Eligible Passengers = (
 5. Summer 2025 patterns are assumed to provide a reasonable baseline for future schedules.
 6. The model applies only to flights departing from London Heathrow (LHR).
 
----
-
 ## 🚀 Future Improvements
 
 - Introduce aircraft-specific eligibility rates.
