@@ -230,8 +230,6 @@ The lookup model can support future flight schedules through a straightforward p
 | `Lounge_Eligibility_Lookup__Task1_.xlsx` | Completed lookup table and justification |
 | `British_Airways_Summer_Schedule_Dataset.xlsx` | Original Forage dataset |
 
----
-
 ## 👨‍💻 Author
 
 **Jahangir Ali**
