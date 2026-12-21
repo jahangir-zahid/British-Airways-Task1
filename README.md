@@ -172,8 +172,6 @@ Expected Eligible Passengers = (
 - Develop an automated Python-based lookup pipeline.
 - Build a dashboard for visualising predicted lounge demand.
 
----
-
 ## 📈 Scalability
 
 The lookup model can support future flight schedules through a straightforward process:
