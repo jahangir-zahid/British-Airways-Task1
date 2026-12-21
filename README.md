@@ -197,8 +197,6 @@ The lookup model can support future flight schedules through a straightforward p
        Estimate Lounge Demand
 ```
 
----
-
 ## 🛠️ Tools & Technologies
 
 <p align="left">
