@@ -152,8 +152,6 @@ Expected Eligible Passengers = (
 - **Practical:** Uses information available before departure.
 - **Maintainable:** Rates can be recalculated when new data becomes available.
 
----
-
 ## 📝 Assumptions & Limitations
 
 1. Eligibility is calculated as a percentage of total seat capacity because actual booked passenger counts are unavailable.
