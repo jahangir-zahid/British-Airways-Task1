@@ -27,8 +27,6 @@ The model estimates the expected percentage of passengers eligible for Tier 1, T
 - Estimate future lounge demand using available seat capacity.
 - Communicate findings through an Excel-based business deliverable.
 
----
-
 ## 📊 Dataset Overview
 
 | Dataset Information | Details |
