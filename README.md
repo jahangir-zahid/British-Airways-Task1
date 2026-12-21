@@ -115,8 +115,6 @@ The analysis produced the following lookup table:
 | Long-haul Middle East | DXB |
 | Long-haul Asia | HND |
 
----
-
 ## 💡 Practical Business Example
 
 Suppose British Airways has a flight with 180 seats travelling to Europe.
