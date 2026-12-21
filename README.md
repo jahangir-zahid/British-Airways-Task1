@@ -134,8 +134,6 @@ Expected Eligible Passengers = (
 
 **Business Insight:** The lookup model allows lounge demand to be estimated before actual passenger bookings are available.
 
----
-
 ## 🔍 Key Findings
 
 | Finding | Business Insight |
