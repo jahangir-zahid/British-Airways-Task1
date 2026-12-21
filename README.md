@@ -247,8 +247,6 @@ Interested in Data Engineering, Machine Learning, Data Analytics and building in
   <i>Turning raw data into meaningful insights, one project at a time.</i>
 </p>
 
----
-
 <p align="center">
   <sub>British Airways Data Science Virtual Experience — Forage | Task 1</sub>
 </p>
