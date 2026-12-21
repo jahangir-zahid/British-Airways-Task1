@@ -51,8 +51,6 @@ The model estimates the expected percentage of passengers eligible for Tier 1, T
 - `TIER2_ELIGIBLE_PAX`
 - `TIER3_ELIGIBLE_PAX`
 
----
-
 ## ⚙️ Methodology
 
 The project followed a structured data analysis workflow.
