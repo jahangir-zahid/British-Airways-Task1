@@ -95,8 +95,6 @@ Tier Eligibility % = (
 
 Created an Excel lookup table that can estimate lounge eligibility for future flight schedules.
 
----
-
 ## 🏆 Lounge Eligibility Results
 
 The analysis produced the following lookup table:
